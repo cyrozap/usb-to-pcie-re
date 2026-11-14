@@ -16,10 +16,10 @@
 - CPU
   - Compatible with the MCS-51 (8051) instruction set.
   - One clock cycle per machine cycle ("1T").
-    - Instruction cycle counts match the STCmicro STC15 series with the STC-Y5
+    - Instruction cycle counts match the [Digital Core Design DP8051][dp8051]
       8051 core, with the exception of the MOVX instructions, which each seem
-      to take between 2 and 5 clock cycles. See the instruction set summary
-      starting on page 340 of [this PDF][stc] for a list of instructions and
+      to take between 2 and 5 clock cycles. See the instructions set brief
+      starting on page 7 of [this PDF][dp805x] for a list of instructions and
       their cycle counts.
   - Operating frequency: ~114.285714 MHz
     - TODO: Confirm frequency of ASM2464PD(X) CPU.
@@ -238,7 +238,8 @@ Data format depends on the first byte--the mode index.
     - `B`: Brightness: 0-255
 
 
-[stc]: https://web.archive.org/web/20200305112930/http://stcmicro.com/datasheet/STC15F2K60S2-en.pdf
+[dp8051]: https://web.archive.org/web/20260916015003/https://www.dcd.pl/product/dp8051/
+[dp805x]: https://web.archive.org/web/20201028093846if_/https://www.keil.com/dd/docs/datashts/dcd/dp805x_instr.pdf
 [ASM2362]: https://web.archive.org/web/20220608104342/https://www.asmedia.com.tw/product/Ee1YQF9sX7yyajH5/C5cYq34qpByQ6jm6
 [ASM2364]: https://web.archive.org/web/20220703204756/https://www.asmedia.com.tw/product/BD5YqfdsPDqXFqi3/BF2yq24XzDuS5Tr4
 [ASM2464PD]: https://web.archive.org/web/20231113020255/https://www.asmedia.com.tw/product/802zX91Yw3tsFgm4/C64ZX59yu4sY1GW5
